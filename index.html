@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rutuja Palatkar | DevOps &amp; Cloud Security Engineer</title>
+  <meta name="description" content="Rutuja Palatkar: DevOps and cloud security engineer working with AWS, Kubernetes, HashiCorp Vault and healthcare data security.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%233b82f6'/><text x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='28' fill='white'>RP</text></svg>">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Apply saved/system theme before paint to avoid a flash
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+</head>
+<body>
+  <div id="loader"><div class="loader-badge">RP</div></div>
+
+  <!-- NAVBAR -->
+  <nav class="nav">
+    <a href="#home" class="brand"><span class="brand-badge">RP</span><span class="brand-name">Rutuja Palatkar</span></a>
+    <div class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode">
+        <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M1.5 12h3M19.5 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
+        <svg class="moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <button class="icon-btn hamburger" id="menuToggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="home" class="hero section-wrap">
+    <div class="hero-text">
+      <h1>
+        <span class="hello">Hi, I am Rutuja</span>
+        <span class="typed" id="typed"></span><span class="caret">|</span>
+      </h1>
+      <p class="lead">
+        I run AWS and Kubernetes infrastructure for a healthcare SaaS company, where patient data is regulated.
+        I focus on secrets management, database access security, CI/CD and incident response,
+        and I like changes that are tested first, rolled out in stages and easy to undo.
+      </p>
+      <div class="hero-buttons">
+        <a class="btn primary" href="Rutuja_Palatkar_Resume.pdf" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg> Resume
+        </a>
+        <a class="btn ghost" href="#contact">Contact me</a>
+      </div>
+      <div class="socials">
+        <a href="https://www.linkedin.com/in/rutuja-palatkar" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" class="fill"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/></svg>
+        </a>
+        <a href="mailto:rutujapalatkar27@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+        </a>
+        <!-- Add your GitHub: <a href="https://github.com/USERNAME" ...> -->
+      </div>
+    </div>
+    <div class="hero-photo">
+      <!-- To use a real photo: put photo.jpg in this folder and replace the div below with
+           <img src="photo.jpg" alt="Rutuja Palatkar" class="avatar"> -->
+      <div class="avatar avatar-initials">RP</div>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about" class="section fade">
+    <div class="section-wrap">
+      <h2 class="title">About Me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I'm a DevOps engineer at <strong>Sikka</strong> in San Jose, California, where I've worked since July 2023.
+            I own production upgrades and security projects end to end: I plan them, write the scripts and runbooks,
+            roll them out server by server, and write the reports that help managers make decisions.
+          </p>
+          <p>
+            Recently I replaced shared database passwords with short-lived credentials from
+            <strong>HashiCorp Vault</strong> across 60,000+ customer databases, moved engineers to personal
+            single sign-on accounts, and upgraded our production EKS cluster.
+          </p>
+          <p>
+            I hold a <strong>Master's in Computer Engineering</strong> from San Jose State University and the
+            <strong>Certified Kubernetes Application Developer (CKAD)</strong> certification.
+          </p>
+        </div>
+        <div class="stats">
+          <div class="stat"><span class="num">60K+</span><span>customer databases secured with Vault</span></div>
+          <div class="stat"><span class="num">19</span><span>production database servers on SSO access</span></div>
+          <div class="stat"><span class="num">113</span><span>Kubernetes Ingresses in an ALB migration</span></div>
+          <div class="stat"><span class="num">3+</span><span>years in DevOps and cloud security</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section alt fade">
+    <div class="section-wrap">
+      <h2 class="title">Experience</h2>
+      <div class="timeline">
+        <article class="card job">
+          <div class="job-head">
+            <div>
+              <h3>DevOps Engineer</h3>
+              <p class="company">Sikka &#xB7; San Jose, CA</p>
+            </div>
+            <span class="period">Jul 2023 &#x2013; Present</span>
+          </div>
+          <ul>
+            <li>Built a highly available <strong>HashiCorp Vault</strong> cluster on EKS (Raft, ArgoCD GitOps, KMS auto-unseal) and moved an internal SQL portal from root logins to database credentials that rotate every 4 hours, across 60,000+ customer databases with no errors.</li>
+            <li>Replaced the shared root login on 19 production MariaDB servers with personal <strong>JumpCloud</strong> sign-ins (LDAP + SSSD + PAM), least-privilege roles and required TLS, using SSM rollout scripts with check-only mode and one-line rollback.</li>
+            <li>Added nightly Vault backups with CloudWatch/SNS alerts and health alarms on every server, passed a restore drill, and wrote runbooks and a developer onboarding guide.</li>
+            <li>Upgraded production <strong>EKS</strong> from 1.31 to 1.32 and diagnosed an AL2023 IMDS issue that was breaking cluster controllers; leading the move of 113 Ingresses from retired ingress-nginx to AWS ALB.</li>
+            <li>Built <strong>TeamCity</strong> pipelines that deploy a .NET 8 API to EC2 over SSM, replacing error-prone manual uploads.</li>
+            <li>Investigated and contained a server compromise, traced a leaked credential across 17 AWS regions with CloudTrail, and ran an org-wide GitHub security assessment.</li>
+            <li>Kept patient data in production with a scoped, auto-expiring SSO permission set instead of a dev-account copy.</li>
+          </ul>
+          <div class="chips">
+            <span>AWS</span><span>EKS</span><span>HashiCorp Vault</span><span>ArgoCD</span><span>MariaDB</span><span>JumpCloud</span><span>TeamCity</span><span>Python</span><span>Bash</span>
+          </div>
+        </article>
+
+        <article class="card job">
+          <div class="job-head">
+            <div>
+              <h3>Software Engineer</h3>
+              <p class="company">TIBCO</p>
+            </div>
+            <span class="period">May 2022 &#x2013; Aug 2022</span>
+          </div>
+          <ul>
+            <li>Developed and deployed Python microservices on AWS (EC2, Lambda, S3) for scalable, resilient backend services.</li>
+            <li>Diagnosed cloud system failures and added monitoring and alerting to improve reliability and uptime.</li>
+            <li>Automated security and resource monitoring across AWS infrastructure, cutting cloud costs by 17%.</li>
+          </ul>
+          <div class="chips"><span>Python</span><span>AWS Lambda</span><span>EC2</span><span>S3</span><span>Monitoring</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOOLS -->
+  <section id="tools" class="section fade">
+    <div class="section-wrap">
+      <h2 class="title">Tools I Use</h2>
+      <div class="tools" id="toolsGrid"></div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section alt fade">
+    <div class="section-wrap">
+      <h2 class="title">Skills</h2>
+      <div class="grid3">
+        <div class="card skill">
+          <div class="skill-icon">&#x1F510;</div>
+          <h3>Secrets &amp; Access</h3>
+          <p>HashiCorp Vault dynamic secrets, Vault Agent, AWS and Kubernetes auth, JumpCloud LDAP, SSSD/PAM, least-privilege IAM and IRSA.</p>
+        </div>
+        <div class="card skill">
+          <div class="skill-icon">&#x2638;&#xFE0F;</div>
+          <h3>Kubernetes &amp; Cloud</h3>
+          <p>AWS (EC2, EKS, Lambda, SSM, KMS, CloudTrail, Route 53, ACM), EKS upgrades, ArgoCD GitOps, Helm, ALB ingress.</p>
+        </div>
+        <div class="card skill">
+          <div class="skill-icon">&#x1F6E1;&#xFE0F;</div>
+          <h3>Security &amp; Incident Response</h3>
+          <p>Incident investigation and containment, CloudTrail forensics, TLS/PKI, vulnerability management with Qualys, protecting patient data.</p>
+        </div>
+        <div class="card skill">
+          <div class="skill-icon">&#x2699;&#xFE0F;</div>
+          <h3>CI/CD &amp; Automation</h3>
+          <p>TeamCity pipelines, GitHub branch protection, SSM Run Command rollouts with check-only mode, backups and rollback.</p>
+        </div>
+        <div class="card skill">
+          <div class="skill-icon">&#x1F4C8;</div>
+          <h3>Observability</h3>
+          <p>Grafana, Loki, Prometheus, CloudWatch alarms and SNS alerting, log retention policies.</p>
+        </div>
+        <div class="card skill">
+          <div class="skill-icon">&#x1F5C4;&#xFE0F;</div>
+          <h3>Databases &amp; Scripting</h3>
+          <p>MariaDB/MySQL (Enterprise and Community), SQL Server; Python, Bash and PowerShell on Linux and Windows.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section fade">
+    <div class="section-wrap">
+      <h2 class="title">Projects</h2>
+      <div class="grid2">
+        <article class="card project">
+          <div class="project-banner b1"><span>&#x1F511;</span></div>
+          <h3>Short-lived database credentials with Vault</h3>
+          <p>Moved a production SQL portal off shared root logins to Vault-issued credentials that rotate every 4 hours. Tested in isolation first, rolled out in batches to 16 servers, with automatic permission sync, nightly backups and a passed restore drill.</p>
+          <div class="chips"><span>HashiCorp Vault</span><span>EKS</span><span>ArgoCD</span><span>.NET</span><span>MariaDB</span></div>
+        </article>
+        <article class="card project">
+          <div class="project-banner b2"><span>&#x1F464;</span></div>
+          <h3>Single sign-on for production databases</h3>
+          <p>Replaced one shared root password with personal JumpCloud accounts and read-only or read-write roles on 19 servers, using idempotent rollout scripts with a check-only mode, backups and one-line rollback.</p>
+          <div class="chips"><span>JumpCloud</span><span>LDAP</span><span>PAM</span><span>AWS SSM</span><span>Bash</span></div>
+        </article>
+        <article class="card project">
+          <div class="project-banner b3"><span>&#x2638;&#xFE0F;</span></div>
+          <h3>EKS upgrade and ingress-nginx retirement</h3>
+          <p>Upgraded the production EKS cluster from 1.31 to 1.32, found and fixed the root cause of failing node drains, and planned the move of 113 Ingresses to AWS ALB with auto-renewing ACM certificates.</p>
+          <div class="chips"><span>EKS</span><span>AWS ALB</span><span>ACM</span><span>Kubernetes</span></div>
+        </article>
+        <article class="card project">
+          <div class="project-banner b4"><span>&#x1F680;</span></div>
+          <h3>Safe deploy pipelines</h3>
+          <p>Built TeamCity pipelines for a .NET 8 API that publish to S3 and deploy to EC2 through SSM with no SSH, protecting host configuration and adding branch protection on the main branch.</p>
+          <div class="chips"><span>TeamCity</span><span>AWS SSM</span><span>S3</span><span>PowerShell</span><span>GitHub</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section alt fade">
+    <div class="section-wrap contact">
+      <h2 class="title">Contact</h2>
+      <p class="lead center">I'm open to DevOps, cloud security and platform engineering roles. The quickest way to reach me is email or LinkedIn.</p>
+      <div class="contact-cards">
+        <a class="card contact-card" href="mailto:rutujapalatkar27@gmail.com">
+          <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+          <span>rutujapalatkar27@gmail.com</span>
+        </a>
+        <a class="card contact-card" href="https://www.linkedin.com/in/rutuja-palatkar" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" class="fill"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/></svg>
+          <span>linkedin.com/in/rutuja-palatkar</span>
+        </a>
+        <a class="card contact-card" href="Rutuja_Palatkar_Resume.pdf" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>
+          <span>Download resume (PDF)</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">&#xA9; <span id="year"></span> Rutuja Palatkar &#xB7; San Jose, California</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
